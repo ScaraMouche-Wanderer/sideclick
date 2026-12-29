@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Sideclick
+GenericName=Mouse Button Remapper
+Comment=Configure mouse Back and Forward button actions
+Exec=/usr/bin/python3 $HOME/.local/share/sideclick/sideclick.py
+Icon=sideclick
+Terminal=false
+Categories=Settings;HardwareSettings;
+Keywords=mouse;button;buttons;back;forward;side;extra;remap;shortcut;
+StartupNotify=true
+StartupWMClass=io.github.sideclick.Sideclick

@@ -1,0 +1,6 @@
+{
+  "uuid": "sideclick@local",
+  "name": "Sideclick Focus Bridge",
+  "description": "Shares the focused application's desktop ID with Sideclick.",
+  "shell-version": ["51"]
+}

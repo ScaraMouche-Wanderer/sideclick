@@ -1,0 +1,15 @@
+[Unit]
+Description=Sideclick Mouse Button Remapper
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 %h/.local/share/sideclick/sideclickd.py
+Restart=on-failure
+RestartSec=2
+StandardOutput=append:%h/.config/sideclick/sideclickd.log
+StandardError=append:%h/.config/sideclick/sideclickd.log
+
+[Install]
+WantedBy=graphical-session.target
